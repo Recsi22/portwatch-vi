@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:58:49.703Z",
+  "updated": "2026-12-10T05:00:38.436Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -1697,8 +1697,8 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1823,
-        "forks": 116,
+        "stars": 1824,
+        "forks": 117,
         "openIssues": 57,
         "createdAt": "2026-11-21T08:08:39Z",
         "pushedAt": "2026-11-25T13:47:56Z",
@@ -2413,7 +2413,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 99,
+        "stars": 100,
         "forks": 15,
         "openIssues": 2,
         "createdAt": "2026-11-19T20:32:01Z",
@@ -2472,22 +2472,22 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-09T11:57:27Z",
-        "commits7d": 28,
+        "pushedAt": "2026-12-10T03:35:25Z",
+        "commits7d": 29,
         "archived": false,
         "missing": false,
         "missingStatus": 404
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "6fe4363ee066d712799ca74d9afb009e198182250a27d89a03995cbae3d4bd29",
+      "readmeSha": "040197b455e1d0311100319ac813255748c7b3c68929b6f85ad27b34215e466a",
       "claims": [
         {
           "milestone": "playable",
           "text": "GTA VI is playable on the edupode engine: walking and driving in story mode, with saves, at about 23 rendered FPS on an RTX 5070 Ti Laptop GPU."
         }
       ],
-      "readmeChangedAt": "2026-12-09"
+      "readmeChangedAt": "2026-12-10"
     },
     {
       "id": "scarab",
@@ -3396,7 +3396,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 187,
-        "pushedAt": "2026-12-10T01:54:23Z"
+        "pushedAt": "2026-12-10T04:10:59Z"
       }
     },
     {
@@ -3467,7 +3467,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1136,
+        "stars": 1137,
         "pushedAt": "2026-12-09T13:35:58Z"
       }
     },
@@ -3673,9 +3673,9 @@
       "name": "MiniVI",
       "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later).",
       "language": "Rust",
-      "stars": 180,
+      "stars": 188,
       "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-10T00:56:39Z",
+      "pushedAt": "2026-12-10T02:36:58Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4255,7 +4255,7 @@
       "language": "HLSL",
       "stars": 16,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-08T22:06:02Z",
+      "pushedAt": "2026-12-10T04:20:59Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -11583,6 +11583,27 @@
       "pushedAt": "2026-12-04T20:39:41Z"
     },
     {
+      "repo": "NexusRisen/Vice-Custom",
+      "reason": "thin (substance 31)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T04:36:23Z"
+    },
+    {
+      "repo": "noahtroup0-lab/tombs-vi-launcher",
+      "reason": "thin (substance 27)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T03:51:36Z"
+    },
+    {
+      "repo": "Take-Tree-Organization/XblPresenceSet-larp-presence-integration",
+      "reason": "thin (substance 29)",
+      "auto": true,
+      "seenAt": "2026-12-10",
+      "pushedAt": "2026-12-10T04:52:42Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -11591,11 +11612,6 @@
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Scout spotted dankxylese/LeoTux (possible effort, substance 68)."
-    },
     {
       "date": "2026-12-10",
       "kind": "new",
@@ -11634,12 +11650,12 @@
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 54)."
+      "text": "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 52)."
     },
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted Zarexdevs/GMAC (possible effort, substance 46)."
+      "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 61)."
     },
     {
       "date": "2026-12-10",
@@ -11654,12 +11670,7 @@
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 61)."
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "new",
-      "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (possible effort, substance 45)."
+      "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (possible effort, substance 44)."
     },
     {
       "date": "2026-12-10",
@@ -11674,12 +11685,12 @@
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted HXCK3D-off/xbox-gdk-android (possible effort, substance 90)."
+      "text": "Scout spotted Hdpjiax/VICE-CORE (possible effort, substance 86)."
     },
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted HyperExtendedReality/strata (possible effort, substance 98)."
+      "text": "Scout spotted HXCK3D-off/xbox-gdk-android (possible effort, substance 90)."
     },
     {
       "date": "2026-12-10",
@@ -11709,7 +11720,7 @@
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted TeoAra/ArcLab (possible effort, substance 63)."
+      "text": "Scout spotted TeoAra/ArcLab (possible effort, substance 62)."
     },
     {
       "date": "2026-12-10",
@@ -11789,7 +11800,7 @@
     {
       "date": "2026-12-10",
       "kind": "new",
-      "text": "Scout spotted ajcorrea/Project-Radhan (possible effort, substance 71)."
+      "text": "Scout spotted ajcorrea/Project-Radhan (possible effort, substance 70)."
     },
     {
       "date": "2026-12-10",
@@ -11865,6 +11876,11 @@
       "date": "2026-12-10",
       "kind": "new",
       "text": "Scout spotted spacexjr/Netherite (possible effort, substance 51)."
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "new",
+      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 98)."
     },
     {
       "date": "2026-12-10",
@@ -11950,6 +11966,11 @@
       "date": "2026-12-10",
       "kind": "new",
       "text": "Scout spotted b1tninja/gta6 (tool, substance 37)."
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "new",
+      "text": "Scout spotted lobomfz/VIctory-xmem (possible effort, substance 83)."
     },
     {
       "date": "2026-12-10",
@@ -12193,12 +12214,47 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-10T01:58:49.703Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 162 new candidates, 0 flagged, 2 errors.",
-    "lastDmcaCheck": "2026-12-10T01:58:49.703Z",
+    "lastRun": "2026-12-10T05:00:38.436Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 165 new candidates, 0 flagged, 1 errors.",
+    "lastDmcaCheck": "2026-12-10T05:00:38.436Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 PC Release: Rockstar SteamDB Listings Spark Talk",
+      "outlet": "destroy all fanboys!",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSTMtbnpmeG5rRml1eExVYzBUcmxUUmxFcnhkUU9vVGZfbl9SaUlmaVBBRFRHUWFGUURRUHc5a0Q5aGtmem81UHFUcVdRVGNvWEluVEhvN3Vvc2xzN3JVcWk3dlNnNktUemYteWphLXVSUnEyVDdsSzJsSnRxUmtWX1AwZXFvMVFFTGNr?oc=5",
+      "date": "2026-12-10T03:47:23.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC Release Speculation Mounts After New Rockstar Steam Updates",
+      "outlet": "OpenCritic",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEIzUGRUYl90QlgwMGIyTFJicm51NU9tUWZaLTZsWUJZNVl2YmNpdVRWX0lZeXFnN1lWV1E3MkdvYXpPc2FWZV9raGNsdUVkNDlZWWZOU0FldW1KWGlYa3lGUnhxbWVKZnlEOEdkdUVuQmROUmZUaGNva09VV2swSUlVRU1HaGthSnJfQmVGa21MLUZmcjNob1F1X3JPZUg0TktjVQ?oc=5",
+      "date": "2026-12-10T03:42:11.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GitHub cheers a GTA 6-linked PS5 emulator, then hits delete, Kotaku reports",
+      "outlet": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1SjhxbGdOM21FMzZBTWFpOUpUV3VGd2xaN2JFMUtsdE9vY0piU2JRSUR5dTM2RU1mOHJnSzFKMUFzTmwyTzdB?oc=5",
+      "date": "2026-12-10T00:23:10.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Buzz builds over when the PC version of Grand Theft Auto 6 will arrive (TTWO:NASDAQ)",
+      "outlet": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM19zM2ozdFl6eDZ5ZEF4U0t2eklLTmNOVlBhbkRKTmtfNkRXNDZybXNqX0RraWVkcTY1NHZObVU1dlZHOHk4dUFGVENYbFNMOVNHdjZndC1CY3NjTTNTeU91NDc1Ml9IbjFrZkhIRFJpUzZYM0VkSHN5a2dXREFIUzYwRjlieWlNcWRYZndYdFZNUmpZVVpmSm9MSkpCelltUFlHQi1qcFoybUNC?oc=5",
+      "date": "2026-12-09T22:53:54.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Online Reportedly Not Ready, Targets Summer 2027",
+      "outlet": "TechPowerUp",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTN6QmVDdFJtd09ydUtCalpFMW9UTDFmU2d5SnMtYUVEczNpX1NZLTdsVlB1dVdUV1ppWVZxeFJ0VDluX0Y5SWhTQlVvbnBCdmhBVkRUOUNKUGJDaE9faTlLZU9oM2FTMTluYzdyczdoRmMzVXV4Y0Z2NWwyMHZ6bXlvYTIwWTFmQ203ejdnYmxKQdIBlwFBVV95cUxQdXlPdzBuVS13UVVqMnRiRHFQdlAtMF92cVkxX3VRd1FSamdCbHE2VU80MGs4eFByN1NNTUxrc0RoWHRYY2xVMkdhSEZwVy10U0lpSHUyTGFyYnl4b1hhNFlhcFVkTE5rYmgyMEwzVVdTd3hMTHdreFBMMFlVWG5JWi1tV1FaN1JYaEJ5OEFDb0RRMXBkcW13?oc=5",
+      "date": "2026-12-09T22:48:04.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 PC Edition Rumored For An Appearance At The Game Awards",
       "outlet": "TheGamer",
@@ -12235,11 +12291,11 @@
       "via": "Google News"
     },
     {
-      "title": "GitHub cheers a GTA 6-linked PS5 emulator, then hits delete, Kotaku reports",
-      "outlet": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1SjhxbGdOM21FMzZBTWFpOUpUV3VGd2xaN2JFMUtsdE9vY0piU2JRSUR5dTM2RU1mOHJnSzFKMUFzTmwyTzdB?oc=5",
-      "date": "2026-12-09T18:10:28.000Z",
-      "via": "Google News"
+      "title": "GTA 6 PC release rumors surge after Rockstar Steam listings appear ahead of The Game Awards",
+      "outlet": "Player.One on MSN",
+      "link": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-pc-release-rumors-surge-after-rockstar-steam-listings-appear-ahead-of-the-game-awards/ar-AA2jeB7j",
+      "date": "2026-12-09T18:33:16.000Z",
+      "via": "Bing News"
     },
     {
       "title": "GTA 6 Steam Listings Look Old, Not New, Reports Say Ahead of Game Awards",
@@ -12261,13 +12317,6 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ka0RrbmpxU0djazBudzNIbktzNW16YUx3ZGpIb2poTEdfdmhiN1hrTGRNSEIzRTNGTklKUDBQZDR6RkVrbGJtU3lMTmpucU5Tb3ozbzVVbkpsTVZGTG40MjZQZEFnSW1SU3cxQ05BdkxYakMyUndFc05mTQ?oc=5",
       "date": "2026-12-09T15:20:24.000Z",
       "via": "Google News"
-    },
-    {
-      "title": "Buzz builds over when the PC version of Grand Theft Auto 6 will arrive",
-      "outlet": "Seeking Alpha",
-      "link": "https://seekingalpha.com/news/4680964-buzz-builds-over-when-the-pc-version-of-grand-theft-auto-6-will-arrive",
-      "date": "2026-12-09T14:53:00.000Z",
-      "via": "Bing News"
     },
     {
       "title": "GTA 6 Studio’s Placeholder Steam Listings Spark Hope for PC Release Happening Soon – Rumor",
@@ -12380,34 +12429,6 @@
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT3VXanItYXJzd3NhTE9sY2xKMXVSYndkeWVOQTg0Slp5VERkZ185VFM2NklhdDBTbjhNdDNiTllqdkJJcHdlVXNhT0QxVnVDYUNaTHlyRXpjbzYzZ21iX1hQMWRBVDVJSkhqTlFwTFJjeGt5NW5BU0hGbG1mdFlFVTRnaHlObHJEbU9RSDVWUXdiTC1MRER0NHFBX09zRXVVa1hfaUhnTnE3ZjJaX3NrblJVeGhpcXB4NlFMdXZ4T0dILXpsbW1fMEtRYjNaUjAtVlBFbXNfOXdTVjVOQUdvRjlMRm5RZzdmWDdudzEtdzNNTU44TF84?oc=5",
       "date": "2026-12-09T06:12:39.000Z",
       "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC release: Did Rockstar confirm 2027 launch? What Take-Two revealed, expected price, preorder, Steam availability",
-      "outlet": "Mint",
-      "link": "https://www.livemint.com/technology/gta-6-pc-release-did-rockstar-confirm-2027-launch-what-take-two-revealed-expected-price-preorder-steam-availability-11796815298900.html",
-      "date": "2026-12-09T05:19:00.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "Official GTA 6 PC release possible after unusual Steam activity from Rockstar",
-      "outlet": "Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnhtdzd3QU9HX182Z2V4N1p0azEyQjNWZnF1WC1rUUh5akpjNllyN1EzdGJQenNRcXptMmZGM01Qa2c5Ul9PTDl1SVdRWXBybk9BZzBfMVBidkhKX2ZkS3AwOUZoNTVGYVBMbWpkRVRINWpBVDlVczhvZEJjTjZfQktFQ25Ka1RFcGg3UTBLMER1MG5SNXZHOVhzTFdQLXNRMllpSW0zeC1fMmIzdmVkemtHOUVQUU1vYkRaTXBPWQ?oc=5",
-      "date": "2026-12-09T04:51:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ahead of The Game Awards",
-      "outlet": "GamesRadar+ on MSN",
-      "link": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards/ar-AA2jcPah",
-      "date": "2026-12-09T04:48:04.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "GTA 6 PC Release Speculation Mounts After New Rockstar Steam Updates",
-      "outlet": "Game Rant",
-      "link": "https://gamerant.com/gta-6-pc-release-rockstar-steam/",
-      "date": "2026-12-09T02:00:00.000Z",
-      "via": "Bing News"
     }
   ],
   "dmca": [
